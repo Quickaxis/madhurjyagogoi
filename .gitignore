@@ -1,0 +1,6 @@
+# Ignore the separate Northeast healthcare project
+/Northeast healthcare & hospitals/
+
+# Ignore local system/IDE files
+.DS_Store
+Thumbs.db
